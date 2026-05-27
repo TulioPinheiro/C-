@@ -1,0 +1,14 @@
+C:\Users\Tulio\Desktop\C#\MeuPerfilDev\bin\Debug\net10.0\MeuPerfilDev.exe
+C:\Users\Tulio\Desktop\C#\MeuPerfilDev\bin\Debug\net10.0\MeuPerfilDev.deps.json
+C:\Users\Tulio\Desktop\C#\MeuPerfilDev\bin\Debug\net10.0\MeuPerfilDev.runtimeconfig.json
+C:\Users\Tulio\Desktop\C#\MeuPerfilDev\bin\Debug\net10.0\MeuPerfilDev.dll
+C:\Users\Tulio\Desktop\C#\MeuPerfilDev\bin\Debug\net10.0\MeuPerfilDev.pdb
+C:\Users\Tulio\Desktop\C#\MeuPerfilDev\obj\Debug\net10.0\MeuPerfilDev.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tulio\Desktop\C#\MeuPerfilDev\obj\Debug\net10.0\MeuPerfilDev.AssemblyInfoInputs.cache
+C:\Users\Tulio\Desktop\C#\MeuPerfilDev\obj\Debug\net10.0\MeuPerfilDev.AssemblyInfo.cs
+C:\Users\Tulio\Desktop\C#\MeuPerfilDev\obj\Debug\net10.0\MeuPerfilDev.csproj.CoreCompileInputs.cache
+C:\Users\Tulio\Desktop\C#\MeuPerfilDev\obj\Debug\net10.0\MeuPerfilDev.dll
+C:\Users\Tulio\Desktop\C#\MeuPerfilDev\obj\Debug\net10.0\refint\MeuPerfilDev.dll
+C:\Users\Tulio\Desktop\C#\MeuPerfilDev\obj\Debug\net10.0\MeuPerfilDev.pdb
+C:\Users\Tulio\Desktop\C#\MeuPerfilDev\obj\Debug\net10.0\MeuPerfilDev.genruntimeconfig.cache
+C:\Users\Tulio\Desktop\C#\MeuPerfilDev\obj\Debug\net10.0\ref\MeuPerfilDev.dll
